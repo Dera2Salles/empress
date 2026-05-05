@@ -1,4 +1,4 @@
-import { registerTool } from "../server/mcp";
+import { registerTool } from "../config/mcp";
 import * as z from "zod/v4";
 import { getTva } from "../service/get_tva";
 

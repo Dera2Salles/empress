@@ -1,2 +1,2 @@
-import { run } from "./server/express";
+import { run } from "./config/express";
 run();

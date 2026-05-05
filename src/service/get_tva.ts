@@ -1,3 +1,3 @@
-export function getTva(id: number) {
-  return 20;
+export function getTva(number: number) {
+  return 20 * number;
 }

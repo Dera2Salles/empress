@@ -1,5 +1,5 @@
 import * as z from "zod/v4";
-import { registerTool } from "../server/mcp";
+import { registerTool } from "../config/mcp";
 
 registerTool((server) => {
   server.registerTool(
